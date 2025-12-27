@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 799,
+    "category": "Electronics",
+    "stock": 25,
+    "description": "A smooth and responsive wireless mouse with ergonomic design.",
+    "createdAt": "2025-06-12T10:30:00Z",
+    "isActive": true,
+    "tags": ["accessories","wireless","mouse"],
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Headphones",
+    "price": 2499,
+    "category": "Electronics",
+    "stock": 10,
+    "description": "Noise-cancelling over-ear headphones with deep bass.",
+    "createdAt": "2025-05-20T14:15:00Z",
+    "isActive": true,
+    "tags": ["audio","wireless","music"],
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400"
+  },
+  {
+    "id": 3,
+    "name": "Office Chair",
+    "price": 5499,
+    "category": "Furniture",
+    "stock": 5,
+    "description": "Ergonomic office chair with adjustable height and lumbar support.",
+    "createdAt": "2025-03-08T09:00:00Z",
+    "isActive": true,
+    "tags": ["furniture","office","ergonomic"],
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400"
+  },
+  {
+    "id": 4,
+    "name": "Coffee Mug",
+    "price": 299,
+    "category": "Kitchen",
+    "stock": 50,
+    "description": "Ceramic coffee mug with heat-resistant handle.",
+    "createdAt": "2025-07-01T08:45:00Z",
+    "isActive": true,
+    "tags": ["kitchen","mug","ceramic"],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400"
+  },
+  {
+    "id": 5,
+    "name": "Yoga Mat",
+    "price": 999,
+    "category": "Sports",
+    "stock": 18,
+    "description": "Eco-friendly yoga mat with non-slip surface.",
+    "createdAt": "2025-04-15T16:20:00Z",
+    "isActive": false,
+    "tags": ["fitness","yoga","mat"],
+    "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?w=400"
+  },
+
+  {
+    "id": 6,
+    "name": "Laptop Stand",
+    "price": 1899,
+    "category": "Electronics",
+    "stock": 12,
+    "description": "Adjustable laptop stand for better posture and cooling.",
+    "createdAt": "2025-02-11T11:10:00Z",
+    "isActive": true,
+    "tags": ["laptop","accessories","stand"],
+    "image": "https://images.unsplash.com/photo-1616627984619-08cfe93e59f5?w=400"
+  },
+  {
+    "id": 7,
+    "name": "Water Bottle",
+    "price": 499,
+    "category": "Sports",
+    "stock": 40,
+    "description": "Stainless steel water bottle with 1L capacity.",
+    "createdAt": "2025-01-25T12:00:00Z",
+    "isActive": true,
+    "tags": ["sports","bottle","water"],
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"
+  },
+  {
+    "id": 8,
+    "name": "Smartwatch",
+    "price": 7999,
+    "category": "Electronics",
+    "stock": 8,
+    "description": "Feature-rich smartwatch with health tracking and notifications.",
+    "createdAt": "2025-06-01T09:45:00Z",
+    "isActive": false,
+    "tags": ["electronics","watch","smart"],
+    "image": "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400"
+  },
+  {
+    "id": 9,
+    "name": "Gaming Keyboard",
+    "price": 3499,
+    "category": "Electronics",
+    "stock": 15,
+    "description": "Mechanical keyboard with RGB lighting and customizable keys.",
+    "createdAt": "2025-02-18T13:25:00Z",
+    "isActive": true,
+    "tags": ["gaming","keyboard","rgb"],
+    "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=400"
+  },
+  {
+    "id": 10,
+    "name": "Desk Lamp",
+    "price": 1299,
+    "category": "Furniture",
+    "stock": 30,
+    "description": "LED desk lamp with adjustable brightness and angle.",
+    "createdAt": "2025-03-25T15:40:00Z",
+    "isActive": true,
+    "tags": ["lamp","light","desk"],
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+  }
+]
